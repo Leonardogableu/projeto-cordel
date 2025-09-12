@@ -21,7 +21,7 @@ html, body{
 
 }
 header {
-    background-color: black;
+    background-color: rgb(38, 8, 209);
     color: white;
     text-align: center;
 }
@@ -74,14 +74,14 @@ section.imagem > p {
     text-shadow: 1px 1px 0px black ;
 }
 section#img01{
-    background-image: url("../imagens/background001.jpg");
+    background-image: url("../imagens/lotus-7343734_1920.jpg");
     background-position: right center;
 }
 section#img02{
     background-image: url("../imagens/background002.jpg");
 }
 footer {
-    background-color: black;
+    background-color: rgb(38, 8, 209);
     text-align: center;
     color: white;
     padding: 10px;
